@@ -1,0 +1,102 @@
+# CV data in RenderCV format, rendered by the al_folio_cv plugin on /cv/.
+# Dates: "YYYY", "YYYY-MM" or "YYYY-MM-DD"; use end_date: present for ongoing entries.
+# Lines marked TODO are details that were not on the old website — fill them in or delete them.
+
+cv:
+  name: Sadegh Mohammadian
+  label: Undergraduate student in Computer Engineering, Sharif University of Technology
+  email: sadegh803211@gmail.com
+  location: # TODO e.g. Tehran, Iran
+  website: https://sadegh-moh.github.io
+  summary: >
+    Final-year Computer Engineering undergraduate interested in model architecture design and sequence modeling,
+    and in reasoning and interpretability in vision-language models.
+
+  sections:
+    Education:
+      - institution: Sharif University of Technology
+        location: Tehran, Iran
+        url: https://ce.sharif.ir/
+        area: Computer Engineering
+        studyType: B.Sc.
+        start_date: # TODO e.g. 2022-09
+        end_date: present
+
+    Experience:
+      - company: NeuroAI Lab, EPFL
+        position: Research Intern
+        location: Lausanne, Switzerland
+        url: https://www.epfl.ch/labs/schrimpflab/
+        start_date: 2026-07
+        end_date: present
+        summary: Vision-language models. Advisor — Prof. Martin Schrimpf.
+
+      - company: QCRI LLM Lab, Qatar Computing Research Institute
+        position: Research Intern
+        url: https://www.hbku.edu.qa/en/qcri
+        start_date: 2025-11
+        end_date: present
+        summary: Vision-language models. Advisor — Prof. Ehsaneddin Asgari.
+
+      - company: Sharif ML Lab (MLL), Sharif University of Technology
+        position: Research Assistant
+        location: Tehran, Iran
+        start_date: 2025-04
+        end_date: present
+        summary: Reasoning and interpretability in vision-language models. Advisor — Prof. Mahdieh Soleymani Baghshah.
+
+      - company: Cornell University (with Ali Behrouz)
+        position: Research Collaborator
+        url: https://alibehrouz.com/
+        start_date: # TODO e.g. 2025-06
+        end_date: # TODO e.g. 2025-12
+        summary: Memory-based architectures for long video generation.
+
+    Publications:
+      - title: Understanding Counting Mechanisms in Large Language and Vision-Language Models
+        publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
+        date: "2026"
+        url: https://arxiv.org/abs/2511.17699
+        summary: H. Hasani*, A. Izadi*, F. Askari*, M. Bagherian, S. Mohammadian, M. Izadi, M. Soleymani Baghshah (* equal contribution)
+
+      - title: "Uncovering Grounding IDs: How External Cues Shape Multi-Modal Binding"
+        publisher: International Conference on Machine Learning (ICML), 2026
+        date: "2026"
+        url: https://arxiv.org/abs/2509.24072
+        summary: H. Hasani*, A. Izadi*, F. Askari*, M. Bagherian*, S. Mohammadian*, M. Izadi, M. Soleymani Baghshah (* equal contribution)
+
+      - title: Mechanistic Interpretability of Large-Scale Counting in LLMs through a System-2 Strategy
+        publisher: Findings of the Association for Computational Linguistics (ACL), 2026
+        date: "2026"
+        url: https://arxiv.org/abs/2601.02989
+        summary: H. Hasani, M. Banayeeanzade, A. Nafisi, S. Mohammadian, F. Askari, M. Bagherian, A. Izadi, M. Soleymani Baghshah
+
+      - title: Improving Spatial-Temporal Reasoning in Video-Language Models with Structured Video Prompting
+        publisher: ECCV X-Reason Workshop (accepted), 2026
+        date: "2026"
+        url: https://arxiv.org/abs/2608.28666
+        summary: S. Mohammadian
+
+      - title: "EYE-Q: A Multilingual Benchmark for Visual Word Puzzle Solving and Image-to-Phrase Reasoning"
+        publisher: Under review, 2026
+        date: "2026"
+        url: https://arxiv.org/abs/2601.03400
+        summary: A. Najar, A. Mirrokni, A. Izadyari*, S. Mohammadian*, A. H. Sharifizade*, A. Meskin*, M. Bagherian*, E. Asgari (* equal contribution)
+
+    Interests:
+      - name: Research
+        keywords:
+          - model architecture design
+          - sequence modeling
+          - reasoning in vision-language models
+          - interpretability of vision-language models
+
+    # Skills:
+    #   - name: Programming
+    #     keywords: [Python, PyTorch, C++]
+    #
+    # Honors and Awards:
+    #   - name: ...
+    #     date: 2024
+    #     awarder: ...
+    #     summary: ...
