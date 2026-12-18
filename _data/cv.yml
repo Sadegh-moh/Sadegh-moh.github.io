@@ -27,32 +27,57 @@ cv:
         position: Research Intern
         location: Lausanne, Switzerland
         url: https://www.epfl.ch/labs/schrimpflab/
-        start_date: 2026-07
-        end_date: present
-        summary: Vision-language models. Advisor — Prof. Martin Schrimpf.
+        start_date: "2027-07"
+        end_date: "2027-11"
+        date_label: "July 2027 – Nov. 2027"
+        logo: /assets/img/logos/epfl.png
+        logo_alt: EPFL
+        display_order: 1
+        summary: Vision-language models.
+        supervisor: Prof. Martin Schrimpf
 
-      - company: QCRI LLM Lab, Qatar Computing Research Institute
-        position: Research Intern
-        url: https://www.hbku.edu.qa/en/qcri
-        start_date: 2025-11
-        end_date: present
-        summary: Vision-language models. Advisor — Prof. Ehsaneddin Asgari.
+      - company: Cornell University
+        position: Research Assistant
+        url: https://alibehrouz.com/
+        start_date: "2025-10"
+        end_date: "2026-06"
+        date_label: "Oct. 2025 – June 2026"
+        logo: /assets/img/logos/cornell-logo.png
+        logo_alt: Cornell University
+        display_order: 2
+        summary: Memory-based architectures for long video generation.
+        supervisor: Ali Behrouz
 
       - company: Sharif ML Lab (MLL), Sharif University of Technology
         position: Research Assistant
         location: Tehran, Iran
-        start_date: 2025-04
-        end_date: present
-        summary: Reasoning and interpretability in vision-language models. Advisor — Prof. Mahdieh Soleymani Baghshah.
+        start_date: "2025-05"
+        end_date: "2026-03"
+        date_label: "May 2025 – March 2026"
+        logo: /assets/img/logos/sharif-ml-lab.png
+        logo_alt: Sharif ML Lab
+        display_order: 3
+        summary: Reasoning and interpretability in vision-language models.
+        supervisor: Prof. Mahdieh Soleymani Baghshah
 
-      - company: Cornell University (with Ali Behrouz)
-        position: Research Collaborator
-        url: https://alibehrouz.com/
-        start_date: # TODO e.g. 2025-06
-        end_date: # TODO e.g. 2025-12
-        summary: Memory-based architectures for long video generation.
+      - company: QCRI LLM Lab, Qatar Computing Research Institute
+        position: Research Assistant
+        url: https://www.hbku.edu.qa/en/qcri
+        start_date: "2025-11"
+        end_date: "2026-06"
+        date_label: "Nov. 2025 – June 2026"
+        logo: /assets/img/logos/qcri.png
+        logo_alt: QCRI
+        display_order: 4
+        summary: Vision-language models.
+        supervisor: Prof. Ehsaneddin Asgari
 
     Publications:
+      - title: "CLIO: Long Video Generation with Memory Caching"
+        publisher: Under review, 2026
+        date: "2026"
+        summary: 'S. Mohammadian\*, A. Izadyari\*, A. Mirrokni\*, A. Najar\*, A. Behrouz (\* equal contribution)'
+
       - title: Understanding Counting Mechanisms in Large Language and Vision-Language Models
         publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
         date: "2026"

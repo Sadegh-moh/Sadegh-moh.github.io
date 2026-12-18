@@ -1,0 +1,145 @@
+{% comment %}
+  Site-specific experience renderer. Use display_order for the requested CV
+  order, rather than the plugin's default end-date ordering.
+{% endcomment %}
+<style>
+  .cv .cv-experience-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    width: 100%;
+  }
+  .cv .cv-experience-list > li {
+    list-style: none;
+    width: 100%;
+    padding: 1rem 0;
+  }
+  .cv .cv-experience-list .experience-row {
+    display: grid;
+    grid-template-columns: minmax(166px, 178px) minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+  .cv .cv-experience-list .experience-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 0;
+  }
+  .cv .cv-experience-list .experience-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 64px;
+    margin: 0 0 7px;
+    padding: 5px;
+    background: white;
+    border-radius: 4px;
+  }
+  .cv .cv-experience-list .experience-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 112px;
+    max-height: 58px;
+    object-fit: contain;
+  }
+  .cv .cv-experience-list .experience-date {
+    display: inline-block;
+    min-width: 0;
+    max-width: none;
+    white-space: nowrap !important;
+    padding: 5px 7px;
+    line-height: 1.35;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: none !important;
+    color: #fff;
+    background: var(--global-theme-color);
+    border-radius: 4px;
+  }
+  .cv .cv-experience-list .experience-location {
+    font-size: 0.7rem;
+    margin: 5px 0 0;
+    line-height: 1.4;
+    white-space: normal;
+  }
+  .cv .cv-experience-list .experience-details {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .cv .cv-experience-list .experience-details h6 {
+    margin: 0 0 5px;
+  }
+  .cv .cv-experience-list .experience-institution,
+  .cv .cv-experience-list .experience-research {
+    font-size: 0.95rem;
+  }
+  .cv .cv-experience-list .experience-research {
+    font-style: italic;
+  }
+  .cv .cv-experience-list .experience-supervisor {
+    font-size: 0.92rem;
+    line-height: 1.45;
+    margin: 6px 0 0;
+  }
+  @media (max-width: 575px) {
+    .cv .cv-experience-list .experience-row {
+      grid-template-columns: 134px minmax(0, 1fr);
+      gap: 10px;
+    }
+    .cv .cv-experience-list .experience-logo {
+      height: 52px;
+      padding: 4px;
+    }
+    .cv .cv-experience-list .experience-logo img {
+      max-height: 44px;
+    }
+    .cv .cv-experience-list .experience-date {
+      font-size: 0.65rem;
+      padding: 5px 4px;
+    }
+  }
+</style>
+{% assign experience_entries = entries | sort: 'display_order' %}
+<ul class="card-text font-weight-light list-group list-group-flush cv-experience-list">
+  {% for entry in experience_entries %}
+    <li class="list-group-item">
+      <div class="experience-row">
+        <div class="experience-left">
+          {% if entry.logo %}
+            <div class="experience-logo">
+              <img src="{{ entry.logo | relative_url }}" alt="{{ entry.logo_alt | default: entry.company | escape }} logo" loading="lazy">
+            </div>
+          {% endif %}
+          {% if entry.date_label %}
+            <span class="badge experience-date">{{ entry.date_label | escape }}</span>
+          {% endif %}
+          {% if entry.location %}
+            <p class="experience-location">
+              <i class="fa-solid fa-location-dot iconlocation" aria-hidden="true"></i> {{ entry.location | escape }}
+            </p>
+          {% endif %}
+        </div>
+        <div class="experience-details">
+          <h6 class="title font-weight-bold">
+            {% if entry.url %}
+              <a href="{{ entry.url }}">{{ entry.position | escape }}</a>
+            {% else %}
+              {{ entry.position | escape }}
+            {% endif %}
+          </h6>
+          <h6 class="experience-institution">{{ entry.company | escape }}</h6>
+          {% if entry.summary %}
+            <h6 class="experience-research">{{ entry.summary | escape }}</h6>
+          {% endif %}
+          {% if entry.supervisor %}
+            <p class="experience-supervisor">Supervisor: {{ entry.supervisor | escape }}</p>
+          {% endif %}
+        </div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
