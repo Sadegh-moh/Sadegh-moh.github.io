@@ -33,8 +33,10 @@ cv:
         logo: /assets/img/logos/epfl.png
         logo_alt: EPFL
         display_order: 1
-        summary: Vision-language models.
+        about_name: NeuroAI Lab, EPFL
+        summary: "Brain Modeling & LLMs"
         supervisor: Prof. Martin Schrimpf
+        supervisor_url: https://scholar.google.com/citations?user=RiZ-RdwAAAAJ&hl=en
 
       - company: Cornell University
         position: Research Assistant
@@ -45,8 +47,10 @@ cv:
         logo: /assets/img/logos/cornell-logo.png
         logo_alt: Cornell University
         display_order: 2
+        about_name: Cornell University
         summary: Memory-based architectures for long video generation.
         supervisor: Ali Behrouz
+        supervisor_url: https://alibehrouz.com/
 
       - company: Sharif ML Lab (MLL), Sharif University of Technology
         position: Research Assistant
@@ -57,8 +61,10 @@ cv:
         logo: /assets/img/logos/sharif-ml-lab.png
         logo_alt: Sharif ML Lab
         display_order: 3
+        about_name: Sharif ML Lab
         summary: Reasoning and interpretability in vision-language models.
         supervisor: Prof. Mahdieh Soleymani Baghshah
+        supervisor_url: https://scholar.google.com/citations?hl=en&user=S1U0KlgAAAAJ
 
       - company: QCRI LLM Lab, Qatar Computing Research Institute
         position: Research Assistant
@@ -69,8 +75,10 @@ cv:
         logo: /assets/img/logos/qcri.png
         logo_alt: QCRI
         display_order: 4
+        about_name: QCRI LLM Lab
         summary: Vision-language models.
         supervisor: Prof. Ehsaneddin Asgari
+        supervisor_url: https://scholar.google.com/citations?user=lIVvIFsAAAAJ&hl=en
 
     Publications:
       - title: "CLIO: Long Video Generation with Memory Caching"

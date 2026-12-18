@@ -84,7 +84,7 @@ latest_posts:
 
 I am a final-year undergraduate student in Computer Engineering at [Sharif University of Technology](https://ce.sharif.ir/).
 
-I am broadly interested in model architecture design and sequence modeling, as well as reasoning and interpretability in vision-language models. I was a research intern at the [EPFL NeuroAI Lab](https://www.epfl.ch/labs/schrimpflab/), where I worked with [Prof. Martin Schrimpf](https://people.epfl.ch/martin.schrimpf). I also worked with [Ali Behrouz](https://alibehrouz.com/) at Cornell University on memory-based architectures for long video generation. I have worked with [Prof. Mahdieh Soleymani](https://scholar.google.com/citations?hl=en&user=S1U0KlgAAAAJ) at the MLL Lab on reasoning and interpretability in vision-language models, and was a research intern at the [Qatar Computing Research Institute (QCRI)](https://www.hbku.edu.qa/en/qcri) with [Prof. Ehsaneddin Asgari](https://llm-lab.org/ehsan/).
+I am broadly interested in model architecture design and sequence modeling, as well as reasoning and interpretability in vision-language models. I will be a research intern at the [EPFL NeuroAI Lab](https://www.epfl.ch/labs/schrimpflab/), working with [Prof. Martin Schrimpf](https://people.epfl.ch/martin.schrimpf) on brain modeling and LLMs. I also worked with [Ali Behrouz](https://alibehrouz.com/) at Cornell University on memory-based architectures for long video generation. I have worked with [Prof. Mahdieh Soleymani](https://scholar.google.com/citations?hl=en&user=S1U0KlgAAAAJ) at the MLL Lab on reasoning and interpretability in vision-language models, and was a research assistant at the [Qatar Computing Research Institute (QCRI)](https://www.hbku.edu.qa/en/qcri) with [Prof. Ehsaneddin Asgari](https://llm-lab.org/ehsan/).
 
 <div class="about-links">
   <a href="mailto:sadegh803211@gmail.com"><i class="fa-solid fa-envelope"></i>Email</a>
@@ -96,30 +96,19 @@ I am broadly interested in model architecture design and sequence modeling, as w
 ## research experience
 
 <div class="experience-list">
+  {% assign experience_entries = site.data.cv.cv.sections.Experience | sort: 'display_order' %}
+  {% for entry in experience_entries %}
   <div class="experience-item">
     <div>
-      <p><strong>NeuroAI Lab, EPFL</strong></p>
-      <p class="meta">Vision-language models &bull; Jul. 2026 &ndash; present</p>
-      <p>Advisor: <a href="https://scholar.google.com/citations?user=RiZ-RdwAAAAJ&hl=en">Prof. Martin Schrimpf</a></p>
+      <p><strong>{{ entry.about_name | default: entry.company | escape }}</strong></p>
+      <p class="meta">{{ entry.summary | escape }} &bull; {{ entry.date_label | escape }}</p>
+      <p>Advisor: {% if entry.supervisor_url %}<a href="{{ entry.supervisor_url | escape }}">{{ entry.supervisor | escape }}</a>{% else %}{{ entry.supervisor | escape }}{% endif %}</p>
     </div>
-    <div class="logo"><img src="{{ '/assets/img/logos/epfl.png' | relative_url }}" alt="EPFL"></div>
+    {% if entry.logo %}
+    <div class="logo"><img src="{{ entry.logo | relative_url }}" alt="{{ entry.logo_alt | default: entry.company | escape }}"></div>
+    {% endif %}
   </div>
-  <div class="experience-item">
-    <div>
-      <p><strong>QCRI LLM Lab</strong></p>
-      <p class="meta">Vision-language models &bull; Nov. 2025 &ndash; present</p>
-      <p>Advisor: <a href="https://scholar.google.com/citations?user=lIVvIFsAAAAJ&hl=en">Prof. Ehsaneddin Asgari</a></p>
-    </div>
-    <div class="logo"><img src="{{ '/assets/img/logos/qcri.png' | relative_url }}" alt="QCRI"></div>
-  </div>
-  <div class="experience-item">
-    <div>
-      <p><strong>Sharif ML Lab</strong></p>
-      <p class="meta">Vision-language models &bull; Apr. 2025 &ndash; present</p>
-      <p>Advisor: <a href="https://scholar.google.com/citations?hl=en&user=S1U0KlgAAAAJ">Prof. Mahdieh Soleymani</a></p>
-    </div>
-    <div class="logo"><img src="{{ '/assets/img/logos/sharif-ml-lab.png' | relative_url }}" alt="Sharif ML Lab"></div>
-  </div>
+  {% endfor %}
 </div>
 
 <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a></h2>
